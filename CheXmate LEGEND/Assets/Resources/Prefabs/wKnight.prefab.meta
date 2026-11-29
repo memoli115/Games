@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3f374d10baaf6d8478b87034955ca882
+labels:
+- Bishop
+- Knight
+- board
+- boardgame
+- chess
+- chessboard
+- game
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

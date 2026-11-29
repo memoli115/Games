@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: 43ef2ba32fda59c42a1410ea490d494b
+labels:
+- Bishop
+- Rook
+- board
+- boardgame
+- chess
+- chessboard
+- game
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50405
+  packageName: Low Poly Chess Pack
+  packageVersion: 1.2
+  assetPath: Assets/BrokenVector/LowpolyChessPack/Prefabs/White Rook.prefab
+  uploadId: 253857
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

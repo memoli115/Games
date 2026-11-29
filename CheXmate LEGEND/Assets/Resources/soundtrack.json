@@ -1,0 +1,76 @@
+{
+    "Songs": [
+        {
+            "Index": 0,
+            "SongName": "Uzunlar (V2)",
+            "AuthorName": "Evdeki Saat",
+            "IsActive": true
+        },
+        {
+            "Index": 1,
+            "SongName": "Seni Dert Etmeler",
+            "AuthorName": "Madrigal",
+            "IsActive": true
+        },
+        {
+            "Index": 2,
+            "SongName": "We Don't Talk Anymore",
+            "AuthorName": "Charlie Puth (feat. Selena Gomez)",
+            "IsActive": true
+        },
+        {
+            "Index": 3,
+            "SongName": "Hold Back The River",
+            "AuthorName": "James Bay",
+            "IsActive": true
+        },
+        {
+            "Index": 4,
+            "SongName": "Bırakma Kendini",
+            "AuthorName": "Kaan Boşnak",
+            "IsActive": true
+        },
+        {
+            "Index": 5,
+            "SongName": "So Far Away",
+            "AuthorName": "Martin Garrix & David Guetta feat. Jamie Scott",
+            "IsActive": true
+        },
+        {
+            "Index": 6,
+            "SongName": "Blondie",
+            "AuthorName": "Sunset Sons",
+            "IsActive": true
+        },
+        {
+            "Index": 7,
+            "SongName": "Medicine",
+            "AuthorName": "Sunset Sons",
+            "IsActive": true
+        },
+        {
+            "Index": 8,
+            "SongName": "On The Road",
+            "AuthorName": "Sunset Sons",
+            "IsActive": true
+        },
+        {
+            "Index": 9,
+            "SongName": "Remember",
+            "AuthorName": "Sunset Sons",
+            "IsActive": true
+        },
+        {
+            "Index": 10,
+            "SongName": "Ride",
+            "AuthorName": "twenty one pilots",
+            "IsActive": true
+        },
+        {
+            "Index": 11,
+            "SongName": "Yadigar Ejder",
+            "AuthorName": "The Ringo Jets",
+            "IsActive": true
+        }
+    ]
+}

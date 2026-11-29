@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c9f8b09f5eb1c4346815f4d00feaaec6
+labels:
+- Bishop
+- Rook
+- board
+- boardgame
+- chess
+- chessboard
+- game
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

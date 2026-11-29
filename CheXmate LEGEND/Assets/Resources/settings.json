@@ -1,0 +1,16 @@
+{
+    "Settings": {
+        "GraphicSettings": {
+            "FPS": 30,
+	    "GraphicsQuality":0
+        },
+        "SoundSettings": {
+            "SFXLevel": 10,
+            "SoundtrackLevel": 10,
+            "Randomize": true
+        },
+        "AnimationSettings": {
+            "CheckAnimation": true
+        }
+    }
+}

@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: SoundtrackRemote
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: SoundtrackRemote
+  m_GUID: 51776f343c22fb24c9b5f3ec5f742f41
+  m_SerializeEntries:
+  - m_GUID: 05dd89c316ef07544be3b281599ab132
+    m_Address: Audio/Soundtrack/Evdeki Saat - Uzunlar (V2)
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Soundtrack
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3a832cd7ae680704792c2b456f627457
+    m_Address: Audio/Soundtrack/Sunset Sons - Remember
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Soundtrack
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5f6c6f07ee44249448958d952604e5a0
+    m_Address: Audio/Soundtrack/Sunset Sons - Medicine
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Soundtrack
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6fc47b561de33c34daa7d2f706c30105
+    m_Address: "Audio/Soundtrack/Kaan Bo\u015Fnak - B\u0131rakma Kendini"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Soundtrack
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9ea6ec293f1b13b418a6c4f27eecf913
+    m_Address: Audio/Soundtrack/The Ringo Jets - Yadigar Ejder
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Soundtrack
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a07c8f104eee27146b77743e8fc76fe8
+    m_Address: Audio/Soundtrack/Martin Garrix & David Guetta feat. Jamie Scott -
+      So Far Away
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Soundtrack
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a4425caaf7ad82048aa4c0aca04156de
+    m_Address: Audio/Soundtrack/Sunset Sons - Blondie
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Soundtrack
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: afb8005b982938e46b11ba8c30e0138d
+    m_Address: Audio/Soundtrack/Charlie Puth (feat. Selena Gomez) - We Don't Talk
+      Anymore
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Soundtrack
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b8cd024e56ddc8946ac5f392015c1624
+    m_Address: Audio/Soundtrack/Madrigal - Seni Dert Etmeler
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Soundtrack
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c2a837db3e18ea949ad76b9026b9f475
+    m_Address: Audio/Soundtrack/twenty one pilots - Ride
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Soundtrack
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f08669f8444904e49bebffeb7aa3a021
+    m_Address: Audio/Soundtrack/James Bay - Hold Back The River
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Soundtrack
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f8c3105b617e1014a9dddc1ef961a163
+    m_Address: Audio/Soundtrack/Sunset Sons - On The Road
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Soundtrack
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: ffcd538dd157de64da186beeb392075d, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 21b93aac398bd24418dc04cbac300d7d, type: 2}
+    - {fileID: 11400000, guid: 32bc4ce9d20d7e34e887d67d768ed7a8, type: 2}

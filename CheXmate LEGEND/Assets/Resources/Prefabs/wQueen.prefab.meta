@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: cc8e60d142b67af48b574b4655973307
+labels:
+- Bishop
+- Queen
+- board
+- boardgame
+- chess
+- chessboard
+- game
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

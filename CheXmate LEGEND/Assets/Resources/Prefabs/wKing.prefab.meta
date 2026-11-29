@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e1b36cff0a4a47d448baefd8fe4a6161
+labels:
+- Bishop
+- King
+- board
+- boardgame
+- chess
+- chessboard
+- game
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

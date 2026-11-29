@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8eb13e1f636a8b442a7431702010bfd4
+labels:
+- Bishop
+- Pawn
+- board
+- boardgame
+- chess
+- chessboard
+- game
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
