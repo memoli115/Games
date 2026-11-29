@@ -26,3 +26,7 @@
 
 .DS_Store
 Thumbs.db
+
+# Firebase configuration files
+**/google-services.json
+**/GoogleService-Info.plist
